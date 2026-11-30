@@ -2,7 +2,7 @@
 
 Estudante de **Ciência da Computação na UFMG** e **estagiário de dados na Radio Memory**.
 Trabalho com pipelines de dados na AWS, otimização de SQL e painéis analíticos.
-Meu foco é **Engenharia de Dados**, e tenho interesse em **Machine Learning**.
+Meu foco é **Engenharia de Dados**, e tenho interesse em **Machine Learning e IA**.
 
 ### O que eu faço
 - Pipelines de ETL com **AWS Glue (PySpark)** e **Lambda**
